@@ -1,0 +1,706 @@
+{
+    "access": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Access.lnk"
+    },
+    "excel": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Excel.lnk"
+    },
+    "google chrome": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Google Chrome.lnk"
+    },
+    "microsoft edge": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Microsoft Edge.lnk"
+    },
+    "msb": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MSB.lnk"
+    },
+    "onedrive": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\OneDrive.lnk"
+    },
+    "onenote": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\OneNote.lnk"
+    },
+    "outlook (classic)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Outlook (classic).lnk"
+    },
+    "powerpoint": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\PowerPoint.lnk"
+    },
+    "publisher": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Publisher.lnk"
+    },
+    "sticky notes (new)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Sticky Notes (new).lnk"
+    },
+    "unstop smarthire": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Unstop SmartHire.lnk"
+    },
+    "wireshark": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Wireshark.lnk"
+    },
+    "word": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Word.lnk"
+    },
+    "remote desktop connection": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Remote Desktop Connection.lnk"
+    },
+    "steps recorder": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Steps Recorder.lnk"
+    },
+    "windows media player legacy": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\Windows Media Player Legacy.lnk"
+    },
+    "character map": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Accessories\\System Tools\\Character Map.lnk"
+    },
+    "component services": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Component Services.lnk"
+    },
+    "computer management": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Computer Management.lnk"
+    },
+    "dfrgui": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\dfrgui.lnk"
+    },
+    "disk cleanup": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Disk Cleanup.lnk"
+    },
+    "event viewer": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Event Viewer.lnk"
+    },
+    "iscsi initiator": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\iSCSI Initiator.lnk"
+    },
+    "memory diagnostics tool": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Memory Diagnostics Tool.lnk"
+    },
+    "odbc data sources (32-bit)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\ODBC Data Sources (32-bit).lnk"
+    },
+    "odbc data sources (64-bit)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\ODBC Data Sources (64-bit).lnk"
+    },
+    "performance monitor": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Performance Monitor.lnk"
+    },
+    "recoverydrive": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\RecoveryDrive.lnk"
+    },
+    "registry editor": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Registry Editor.lnk"
+    },
+    "resource monitor": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Resource Monitor.lnk"
+    },
+    "services": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\services.lnk"
+    },
+    "system configuration": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\System Configuration.lnk"
+    },
+    "system information": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\System Information.lnk"
+    },
+    "task scheduler": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Task Scheduler.lnk"
+    },
+    "windows defender firewall with advanced security": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools\\Windows Defender Firewall with Advanced Security.lnk"
+    },
+    "checksum calculator": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Checksum Calculator\\Checksum Calculator.lnk"
+    },
+    "uninstall checksum calculator": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Checksum Calculator\\Uninstall Checksum Calculator.lnk"
+    },
+    "cryptool 2.1 (stable build 9778.2)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\CrypTool 2\\CrypTool 2.1 (Stable Build 9778.2).lnk"
+    },
+    "uninstall": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\CrypTool 2\\uninstall.lnk"
+    },
+    "deepsound": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\DeepSound 2.0\\DeepSound.lnk"
+    },
+    "uninstall deepsound 2.0": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\DeepSound 2.0\\Uninstall DeepSound 2.0.lnk"
+    },
+    "office language preferences": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Microsoft Office Tools\\Office Language Preferences.lnk"
+    },
+    "mysql shell": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MySQL\\MySQL Shell.lnk"
+    },
+    "mysql workbench 8.0 ce": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MySQL\\MySQL Workbench 8.0 CE.lnk"
+    },
+    "mysql installer - community": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MySQL\\MySQL Installer - Community\\MySQL Installer - Community.lnk"
+    },
+    "mysql 8.0 command line client - unicode": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MySQL\\MySQL Server 8.0\\MySQL 8.0 Command Line Client - Unicode.lnk"
+    },
+    "mysql 8.0 command line client": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\MySQL\\MySQL Server 8.0\\MySQL 8.0 Command Line Client.lnk"
+    },
+    "install additional tools for node.js": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Node.js\\Install Additional Tools for Node.js.lnk"
+    },
+    "node.js command prompt": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Node.js\\Node.js command prompt.lnk"
+    },
+    "node.js": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Node.js\\Node.js.lnk"
+    },
+    "uninstall node.js": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Node.js\\Uninstall Node.js.lnk"
+    },
+    "license (english)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Oracle VirtualBox\\License (English).lnk"
+    },
+    "oracle virtualbox": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Oracle VirtualBox\\Oracle VirtualBox.lnk"
+    },
+    "user manual (pdf, english)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Oracle VirtualBox\\User manual (PDF, English).lnk"
+    },
+    "idle (python 3.13 64-bit)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\IDLE (Python 3.13 64-bit).lnk"
+    },
+    "python 3.13 (64-bit)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\Python 3.13 (64-bit).lnk"
+    },
+    "python 3.13 manuals (64-bit)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\Python 3.13 Manuals (64-bit).lnk"
+    },
+    "python 3.13 module docs (64-bit)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Python 3.13\\Python 3.13 Module Docs (64-bit).lnk"
+    },
+    "task manager": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Task Manager.lnk"
+    },
+    "systools eml viewer": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\SysTools EML Viewer\\SysTools EML Viewer.lnk"
+    },
+    "uninstall systools eml viewer": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\SysTools EML Viewer\\Uninstall SysTools EML Viewer.lnk"
+    },
+    "windows powershell ise (x86)": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell ISE (x86).lnk"
+    },
+    "windows powershell ise": {
+        "type": "shortcut",
+        "value": "C:\\ProgramData\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell ISE.lnk"
+    },
+    "administrative tools": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Administrative Tools.lnk"
+    },
+    "antigravity": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Antigravity.lnk"
+    },
+    "file explorer": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\File Explorer.lnk"
+    },
+    "ollama": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Ollama.lnk"
+    },
+    "visual studio code": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Visual Studio Code.lnk"
+    },
+    "livecaptions": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\LiveCaptions.lnk"
+    },
+    "magnify": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\Magnify.lnk"
+    },
+    "narrator": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\Narrator.lnk"
+    },
+    "on-screen keyboard": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\On-Screen Keyboard.lnk"
+    },
+    "voiceaccess": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Accessibility\\VoiceAccess.lnk"
+    },
+    "browser history viewer": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Foxton Forensics\\Browser History Viewer\\Browser History Viewer.lnk"
+    },
+    "metaeditor": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\MetaTrader 5\\MetaEditor.lnk"
+    },
+    "metatrader 5": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\MetaTrader 5\\MetaTrader 5.lnk"
+    },
+    "jarviscyberui": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\JarvisCyberUI.lnk"
+    },
+    "command prompt": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Command Prompt.lnk"
+    },
+    "control panel": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Control Panel.lnk"
+    },
+    "run": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\System Tools\\Run.lnk"
+    },
+    "windows powershell (x86)": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell (x86).lnk"
+    },
+    "windows powershell": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Windows PowerShell\\Windows PowerShell.lnk"
+    },
+    "metaeditor 5": {
+        "type": "shortcut",
+        "value": "C:\\Users\\Public\\Desktop\\MetaEditor 5.lnk"
+    },
+    "np - chrome": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\Desktop\\Np - Chrome.lnk"
+    },
+    "opencode": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\Desktop\\OpenCode.lnk"
+    },
+    "quick stego": {
+        "type": "shortcut",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\Desktop\\Quick Stego.lnk"
+    },
+    "unstop smarthire 3.0.9": {
+        "type": "exe",
+        "value": "C:\\Program Files\\unstopsmarthire\\unstopsmarthire.exe"
+    },
+    "microsoft office home 2024 - en-us": {
+        "type": "exe",
+        "value": "C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe"
+    },
+    "microsoft 365 - en-us": {
+        "type": "exe",
+        "value": "C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe"
+    },
+    "microsoft onedrive": {
+        "type": "exe",
+        "value": "C:\\Program Files\\Microsoft OneDrive\\26.134.0713.0007\\OneDriveSetup.exe"
+    },
+    "microsoft onenote - en-us": {
+        "type": "exe",
+        "value": "C:\\Program Files\\Common Files\\Microsoft Shared\\ClickToRun\\OfficeClickToRun.exe"
+    },
+    "mysql server 8.0": {
+        "type": "folder",
+        "value": "C:\\Program Files\\MySQL\\MySQL Server 8.0\\"
+    },
+    "mysql router 8.0": {
+        "type": "folder",
+        "value": "C:\\Program Files\\MySQL\\MySQL Router 8.0\\"
+    },
+    "microsoft edge webview2 runtime": {
+        "type": "exe",
+        "value": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\151.0.4129.78\\msedgewebview2.exe"
+    },
+    "npcap": {
+        "type": "exe",
+        "value": "C:\\Program Files\\Npcap\\uninstall.exe"
+    },
+    "microsoft visual c++ 2015-2022 redistributable (x86) - 14.44.35211": {
+        "type": "exe",
+        "value": "C:\\ProgramData\\Package Cache\\{0b5169e3-39da-4313-808e-1f9c0407f3bf}\\VC_redist.x86.exe"
+    },
+    "mysql examples and samples": {
+        "type": "folder",
+        "value": "C:\\Program Files (x86)\\MySQL\\Samples and Examples 8.0"
+    },
+    "microsoft windows desktop runtime - 8.0.25 (x64)": {
+        "type": "exe",
+        "value": "C:\\ProgramData\\Package Cache\\{64c75e04-ef03-4544-b153-24860eac8d23}\\windowsdesktop-runtime-8.0.25-win-x64.exe"
+    },
+    "systools eml viewer v4.0": {
+        "type": "folder",
+        "value": "C:\\Program Files\\SysTools EML Viewer\\"
+    },
+    "mettl secure browser": {
+        "type": "exe",
+        "value": "C:\\ProgramData\\Package Cache\\{c7b10b3f-12d7-4043-92dc-787b2994b2b6}\\MettlSecureBrowserInstaller.exe"
+    },
+    "microsoft visual c++ 2015-2022 redistributable (x64) - 14.44.35211": {
+        "type": "exe",
+        "value": "C:\\ProgramData\\Package Cache\\{d8bbe9f9-7c5b-42c6-b715-9ee898a2e515}\\VC_redist.x64.exe"
+    },
+    "mysql documents": {
+        "type": "folder",
+        "value": "C:\\Program Files (x86)\\MySQL\\MySQL Documentation 8.0"
+    },
+    "antigravity 2.8.0": {
+        "type": "exe",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Local\\Programs\\antigravity\\Antigravity.exe"
+    },
+    "opencode 1.18.18": {
+        "type": "exe",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Local\\Programs\\@opencode-aidesktop\\OpenCode.exe"
+    },
+    "ollama version 0.32.6": {
+        "type": "exe",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Local\\Programs\\Ollama\\unins000.exe"
+    },
+    "microsoft visual studio code (user)": {
+        "type": "exe",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+    },
+    "python 3.13.7 (64-bit)": {
+        "type": "exe",
+        "value": "C:\\Users\\MOHAMMED RISSALATH\\AppData\\Local\\Package Cache\\{9a46f6d0-8f11-4f8f-a23d-d617db01bbb6}\\python-3.13.7-amd64.exe"
+    },
+    "calculator": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsCalculator_8wekyb3d8bbwe!App"
+    },
+    "camera": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsCamera_8wekyb3d8bbwe!App"
+    },
+    "chatgpt classic": {
+        "type": "uwp",
+        "value": "OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0!ChatGPT"
+    },
+    "claude": {
+        "type": "uwp",
+        "value": "Claude_pzs8sxrjxfjjc!Claude"
+    },
+    "click to do": {
+        "type": "uwp",
+        "value": "MicrosoftWindows.Client.CoreAI_cw5n1h2txyewy!ClickToDoApp"
+    },
+    "clock": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsAlarms_8wekyb3d8bbwe!App"
+    },
+    "defragment and optimize drives": {
+        "type": "uwp",
+        "value": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\dfrgui.exe"
+    },
+    "dev home (preview)": {
+        "type": "uwp",
+        "value": "Microsoft.Windows.DevHome_8wekyb3d8bbwe!App"
+    },
+    "device care": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungPCCleaner_3c1yjt4zspk6g!App"
+    },
+    "dolby access": {
+        "type": "uwp",
+        "value": "DolbyLaboratories.DolbyAccess_rz1tebttyb220!App"
+    },
+    "family": {
+        "type": "uwp",
+        "value": "MicrosoftCorporationII.MicrosoftFamily_8wekyb3d8bbwe!App"
+    },
+    "galaxy book smart switch": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SmartSwitchforGalaxyBook_3c1yjt4zspk6g!App"
+    },
+    "galaxy connect": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCoLtd.SamsungContinuityService_wyx1vj98g3asy!App"
+    },
+    "gallery": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.PCGallery_3c1yjt4zspk6g!App"
+    },
+    "game bar": {
+        "type": "uwp",
+        "value": "Microsoft.XboxGamingOverlay_8wekyb3d8bbwe!App"
+    },
+    "get help": {
+        "type": "uwp",
+        "value": "Microsoft.GetHelp_8wekyb3d8bbwe!App"
+    },
+    "get started": {
+        "type": "uwp",
+        "value": "MicrosoftWindows.Client.CBS_cw5n1h2txyewy!WebExperienceHost"
+    },
+    "google meet": {
+        "type": "uwp",
+        "value": "https://duo.google.com/?utm_source=swi/"
+    },
+    "google messages": {
+        "type": "uwp",
+        "value": "https://messages.google.com/web"
+    },
+    "help": {
+        "type": "uwp",
+        "value": "http://www.docs.systoolsgroup.com/eml-viewer/"
+    },
+    "intelr graphics command center": {
+        "type": "uwp",
+        "value": "AppUp.IntelGraphicsExperience_8j3eq9eme6ctt!App"
+    },
+    "journal": {
+        "type": "uwp",
+        "value": "Microsoft.MicrosoftJournal_8wekyb3d8bbwe!App"
+    },
+    "live captions": {
+        "type": "uwp",
+        "value": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\LiveCaptions.exe"
+    },
+    "magnifier": {
+        "type": "uwp",
+        "value": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\magnify.exe"
+    },
+    "media player": {
+        "type": "uwp",
+        "value": "Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic"
+    },
+    "microsoft clipchamp": {
+        "type": "uwp",
+        "value": "Clipchamp.Clipchamp_yxz26nhyzhsrt!App"
+    },
+    "microsoft store": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsStore_8wekyb3d8bbwe!App"
+    },
+    "microsoft teams": {
+        "type": "uwp",
+        "value": "MSTeams_8wekyb3d8bbwe!MSTeams"
+    },
+    "microsoft to do": {
+        "type": "uwp",
+        "value": "Microsoft.Todos_8wekyb3d8bbwe!App"
+    },
+    "microsoft whiteboard": {
+        "type": "uwp",
+        "value": "Microsoft.Whiteboard_8wekyb3d8bbwe!Whiteboard"
+    },
+    "multi control": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCoLtd.MultiControl_wyx1vj98g3asy!App"
+    },
+    "node.js documentation": {
+        "type": "uwp",
+        "value": "https://nodejs.org/download/release/v24.13.0/docs/api/"
+    },
+    "node.js website": {
+        "type": "uwp",
+        "value": "https://nodejs.org/"
+    },
+    "notepad": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsNotepad_8wekyb3d8bbwe!App"
+    },
+    "online support(s service)": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.OnlineSupportSService_3c1yjt4zspk6g!App"
+    },
+    "outlook": {
+        "type": "uwp",
+        "value": "Microsoft.OutlookForWindows_8wekyb3d8bbwe!Microsoft.OutlookforWindows"
+    },
+    "paint": {
+        "type": "uwp",
+        "value": "Microsoft.Paint_8wekyb3d8bbwe!App"
+    },
+    "phone": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungPhone_3c1yjt4zspk6g!FTApp"
+    },
+    "phone link": {
+        "type": "uwp",
+        "value": "Microsoft.YourPhone_8wekyb3d8bbwe!App"
+    },
+    "photos": {
+        "type": "uwp",
+        "value": "Microsoft.Windows.Photos_8wekyb3d8bbwe!App"
+    },
+    "product page": {
+        "type": "uwp",
+        "value": "https://www.systoolsgroup.com/eml-viewer.html"
+    },
+    "python install manager": {
+        "type": "uwp",
+        "value": "PythonSoftwareFoundation.PythonManager_3847v3x7pw1km!Py.Manager.Exe"
+    },
+    "quick assist": {
+        "type": "uwp",
+        "value": "MicrosoftCorporationII.QuickAssist_8wekyb3d8bbwe!App"
+    },
+    "quick search": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungQuickSearch_3c1yjt4zspk6g!App"
+    },
+    "realtek audio console": {
+        "type": "uwp",
+        "value": "RealtekSemiconductorCorp.RealtekAudioControl_dt26b99r8h8gj!App"
+    },
+    "recovery drive": {
+        "type": "uwp",
+        "value": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\RecoveryDrive.exe"
+    },
+    "samsung account": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungAccount_3c1yjt4zspk6g!App"
+    },
+    "samsung cloud": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungCloudPlatformManag_3c1yjt4zspk6g!App"
+    },
+    "samsung notes": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCoLtd.SamsungNotes_wyx1vj98g3asy!App"
+    },
+    "samsung pass": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungPass_3c1yjt4zspk6g!App"
+    },
+    "samsung recovery": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungRecovery_3c1yjt4zspk6g!App"
+    },
+    "samsung settings": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungSettings1.5_3c1yjt4zspk6g!App"
+    },
+    "samsung update": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungUpdate_3c1yjt4zspk6g!App"
+    },
+    "screen recorder": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SamsungScreenRecording_3c1yjt4zspk6g!App"
+    },
+    "second screen": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCoLtd.SecondScreen_wyx1vj98g3asy!App"
+    },
+    "settings": {
+        "type": "uwp",
+        "value": "windows.immersivecontrolpanel_cw5n1h2txyewy!microsoft.windows.immersivecontrolpanel"
+    },
+    "smartthings": {
+        "type": "uwp",
+        "value": "SAMSUNGELECTRONICSCO.LTD.SmartThingsWindows_3c1yjt4zspk6g!App"
+    },
+    "sound recorder": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe!App"
+    },
+    "sticky notes": {
+        "type": "uwp",
+        "value": "Microsoft.MicrosoftStickyNotes_8wekyb3d8bbwe!App"
+    },
+    "terminal": {
+        "type": "uwp",
+        "value": "Microsoft.WindowsTerminal_8wekyb3d8bbwe!App"
+    },
+    "voice access": {
+        "type": "uwp",
+        "value": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\voiceaccess.exe"
+    },
+    "weather": {
+        "type": "uwp",
+        "value": "Microsoft.BingWeather_8wekyb3d8bbwe!App"
+    },
+    "whatsapp": {
+        "type": "uwp",
+        "value": "5319275A.WhatsAppDesktop_cv1g1gvanyjgm!App"
+    },
+    "windows backup": {
+        "type": "uwp",
+        "value": "MicrosoftWindows.Client.CBS_cw5n1h2txyewy!WindowsBackup"
+    },
+    "windows memory diagnostic": {
+        "type": "uwp",
+        "value": "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\\MdSched.exe"
+    },
+    "windows security": {
+        "type": "uwp",
+        "value": "Microsoft.SecHealthUI_8wekyb3d8bbwe!SecHealthUI"
+    },
+    "windows tools": {
+        "type": "uwp",
+        "value": "Microsoft.Windows.AdministrativeTools"
+    },
+    "wireless display": {
+        "type": "uwp",
+        "value": "Microsoft.PPIProjection_cw5n1h2txyewy!Microsoft.PPIProjection"
+    }
+}

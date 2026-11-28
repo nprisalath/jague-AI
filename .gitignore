@@ -1,0 +1,59 @@
+# ============================================
+# Git Ignore for J.A.R.V.I.S. AI Workstation
+# ============================================
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# Large Speech Models & Heavy Binaries (Exceeds GitHub 100MB limit)
+vosk-model*/
+*.carpa
+*.fst
+*.raw
+*.dubm
+*.ie
+scratch/
+
+# Private Configurations & API Keys (DO NOT PUSH TO GITHUB!)
+groq_config.json
+ntfy_config.json
+friday_pin.json
+whatsapp_contacts.json
+
+# User Vaults & Confidential Data
+.jarvis_vault/
+.friday_confidential/
+Screenshots/
+
+# Biometric Trained Models & Face Data
+boss_face_model.xml
+face_user_map.json
+temp_snap.jpg
+temp_recv_phone.wav
+
+# PyInstaller / Build Artifacts
+build/
+dist/
+*.spec
+
+# IDE & Editor Specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.log

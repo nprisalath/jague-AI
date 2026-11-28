@@ -1,0 +1,4 @@
+{
+  "alert_topic": "jarvis_alert_yourname",
+  "cmd_topic": "jarvis_cmd_yourname"
+}
